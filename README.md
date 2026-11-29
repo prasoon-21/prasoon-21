@@ -1,6 +1,6 @@
-# Whattupp folk 🖐️  
+# Hie there 🖐️  
 
-- ᗢ Building **myself**  
+- ᗢ Building **me**  
 - ᗢ Knows nothing
 - ᗢ How to reach me: [click here](https://prasoon-portfolio.pages.dev/)  
 - ᗢ 😊 Pronouns: He/him
